@@ -7,12 +7,18 @@ Facing rules, checked against a working farm and the game's code:
 - a seed extractor drops its output at position + its Direction field (the game's DirectionCD)
 Multi-tile objects are stored at their bottom-left tile. That assumes the object's
 prefabCornerOffset is 0, which has not been checked in the game.
+
+File format: BuildingBlueprint 2.0 (Workshop, 2026-12-19) saves a `Version` and a list of
+`Commands` (BuildingInfo, PlaceCommand.Converter, EntityCommands.WriteTo). Files without a
+`Version` are the 1.x format (`EntityInfos`, `TileInfos`). The mod still loads those, but its
+converter drops arm filters, so `Layout.write` always writes 2.0. `Layout.load` reads both.
 """
 
 import json
+from collections.abc import Callable
 from dataclasses import dataclass
 from pathlib import Path
-from typing import NotRequired, TypedDict
+from typing import Any, NotRequired, TypedDict, cast
 
 type Pos = tuple[int, int]
 
@@ -40,6 +46,32 @@ FURY_FORGE = 4032
 GROUND = 46
 DUG_UP_GROUND = 49
 TILESET_DIRT = 0
+# The mod pastes tiles in list order, and sorts them by MiscHelper.GetPlaceOrder when it saves:
+# pit, water and ground first, then soil and bridges, then everything else, then wall overlays.
+# Keys are TileType values from Pug.Base.dll (read 2026-12-19); any other type is 2.
+PLACE_ORDER: dict[int, int] = {
+    33: 0,  # pit
+    126: 0,  # water
+    GROUND: 0,
+    DUG_UP_GROUND: 1,
+    69: 1,  # smallGrass
+    72: 1,  # floorCrack
+    65: 1,  # bridge
+    70: 3,  # wallGrass
+    128: 3,  # wallCrack
+    129: 3,  # ore
+    133: 3,  # ancientCrystal
+}
+DEFAULT_PLACE_ORDER = 2
+
+# BuildingInfo.Version is a System.Version, which Newtonsoft writes as an object. The mod
+# only checks that the key exists, to tell 2.0 files from 1.x ones.
+FORMAT_VERSION = {"Major": 2, "Minor": 0, "Build": -1, "Revision": -1, "MajorRevision": -1, "MinorRevision": -1}
+# BuildingInfo.Date. A fixed value, so regenerating a blueprint gives the same file.
+SAVE_DATE = "2026-12-19T00:00:00"
+
+# One saved command: {"op": name, ...its fields}. Field names per op are from IPlaceCommand.cs.
+type Command = dict[str, Any]
 
 # Layers, as seen in a working farm: wires and the lowered generator sit under anything
 # (belts, robot arms, torches); a belt can't share a tile with a solid object.
@@ -49,17 +81,27 @@ FLOOR_OBJECTS = frozenset({CONVEYOR_BELT})
 NO_ACCESS_NEEDED = frozenset({TORCH})
 
 
+class ContainerJson(TypedDict):
+    """One chest slot. BuildingBlueprint 2.0 saves chest contents; the generators don't write any."""
+
+    index: int
+    objectID: int
+    variation: int
+
+
 class EntityJson(TypedDict):
+    """One object, in the 1.x file layout. `Layout` keeps objects this way in memory for both formats."""
+
     ObjectID: int
     X: int
     Y: int
     Variation: int
     Direction: list[int]
     Color: int
-    # Filter fields need BuildingBlueprint with upstream PR #6; the 2026-10-15 Workshop release ignores them
     FilterType: NotRequired[int]
     FilterObject: NotRequired[int]
     FilterVariation: NotRequired[int]
+    Containers: NotRequired[list[ContainerJson]]
 
 
 class EntityInfoJson(TypedDict):
@@ -77,11 +119,25 @@ class TileInfoJson(TypedDict):
     Tiles: list[TileJson]
 
 
-class BlueprintJson(TypedDict):
+class LegacyBlueprintJson(TypedDict):
+    """The BuildingBlueprint 1.x format, read only."""
+
     Name: str
     Description: str
     EntityInfos: list[EntityInfoJson]
     TileInfos: list[TileInfoJson]
+    Size: list[int]
+
+
+class BlueprintJson(TypedDict):
+    """The BuildingBlueprint 2.0 format (BuildingInfo, with the mod's JSON settings)."""
+
+    Version: dict[str, int]
+    Name: str
+    Description: str
+    Date: str
+    Favorite: bool
+    Commands: list[Command]
     Size: list[int]
 
 
@@ -132,6 +188,91 @@ class Piece:
             data["FilterObject"] = self.filter.object_id
             data["FilterVariation"] = self.filter.variation
         return data
+
+    @classmethod
+    def from_json(cls, e: EntityJson) -> Piece:
+        found = e.get("FilterType", 0)
+        item_filter = Filter(e.get("FilterObject", 0), e.get("FilterVariation", 0), found) if found else None
+        direction = (e["Direction"][0], e["Direction"][1])
+        return cls(e["ObjectID"], (e["X"], e["Y"]), e["Variation"], direction, e["Color"], item_filter)
+
+
+def entity_commands(e: EntityJson, pos: Pos) -> list[Command]:
+    """The commands for one object, in the order the mod's EntityCommands.WriteTo writes them."""
+    commands: list[Command] = [
+        {"op": "Entity", "objectID": e["ObjectID"], "variation": e["Variation"], "x": pos[0], "y": pos[1]},
+        {"op": "Size", "X": e["X"], "Y": e["Y"]},
+        {"op": "Direction", "dirX": e["Direction"][0], "dirY": e["Direction"][1]},
+    ]
+    if e["Color"]:
+        commands.append({"op": "Paint", "color": e["Color"]})
+    if e.get("FilterType", 0):
+        # The mod saves and pastes only what the game itself sets: a whitelist of one item.
+        if e.get("FilterType") != WHITELIST or not e.get("FilterObject", 0):
+            raise LayoutError(f"object {e['ObjectID']} at {pos}: only a one-item whitelist filter can be saved")
+        commands.append(
+            {
+                "op": "ObjFilter",
+                "filterType": WHITELIST,
+                "filterObject": e.get("FilterObject", 0),
+                "filterVariation": e.get("FilterVariation", 0),
+            }
+        )
+    commands.extend(
+        {"op": "Container", "index": c["index"], "objectID": c["objectID"], "variation": c["variation"]}
+        for c in e.get("Containers", [])
+    )
+    return commands
+
+
+def modify(e: EntityJson, op: str, num: Callable[[str], int]) -> None:
+    """Apply a command that belongs to the Entity before it. Other ops are ignored."""
+    match op:
+        case "size":
+            # the mod treats a size below 1 as 1 (SerializeEntities, PlacePreviewHanlder)
+            e["X"], e["Y"] = max(1, num("X")), max(1, num("Y"))
+        case "direction":
+            e["Direction"] = [num("dirX"), num("dirY")]
+        case "paint":
+            e["Color"] = num("color")
+        case "objfilter":
+            e["FilterType"] = num("filterType")
+            e["FilterObject"] = num("filterObject")
+            e["FilterVariation"] = num("filterVariation")
+        case "container":
+            slot: ContainerJson = {"index": num("index"), "objectID": num("objectID"), "variation": num("variation")}
+            e.setdefault("Containers", []).append(slot)
+        case _:
+            pass
+
+
+def read_commands(commands: list[Command]) -> tuple[list[tuple[Pos, EntityJson]], dict[Pos, list[TileJson]]]:
+    """Objects and tiles from a 2.0 file. Unknown ops are skipped and missing fields are 0, as in the mod."""
+    entities: list[tuple[Pos, EntityJson]] = []
+    tiles: dict[Pos, list[TileJson]] = {}
+    for c in commands:
+        op = str(c.get("op", "")).lower()  # the mod parses it ignoring case
+
+        def num(key: str, c: Command = c) -> int:
+            return int(c.get(key, 0))
+
+        if op == "tile":
+            tiles.setdefault((num("x"), num("y")), []).append({"tileset": num("tileset"), "tileType": num("tileType")})
+        elif op == "entity":
+            entity: EntityJson = {
+                "ObjectID": num("objectID"),
+                "X": 1,
+                "Y": 1,
+                "Variation": num("variation"),
+                "Direction": [0, 0],
+                "Color": 0,
+            }
+            entities.append(((num("x"), num("y")), entity))
+        elif entities:
+            modify(entities[-1][1], op, num)
+        elif op in {"size", "direction", "paint", "objfilter", "container"}:
+            raise LayoutError(f"{c} comes before any Entity command")
+    return entities, tiles
 
 
 class Layout:
@@ -209,40 +350,57 @@ class Layout:
 
     @classmethod
     def load(cls, path: Path) -> Layout:
-        data: BlueprintJson = json.loads(path.read_text(encoding="utf-8-sig"))
+        """Read a blueprint in either format."""
+        data: dict[str, Any] = json.loads(path.read_text(encoding="utf-8-sig"))
         layout = cls()
-        for info in data["EntityInfos"]:
+        if "Version" in data:
+            entities, tiles = read_commands(data.get("Commands") or [])
+            for pos, e in entities:
+                layout.put(pos, Piece.from_json(e))
+                if "Containers" in e:
+                    layout.cells[pos][-1]["Containers"] = e["Containers"]
+            layout.tiles = tiles
+            return layout
+        legacy = cast("LegacyBlueprintJson", data)
+        for info in legacy["EntityInfos"]:
             x, y = info["Position"]
             for e in info["Entities"]:
-                direction = (e["Direction"][0], e["Direction"][1])
-                found = e.get("FilterType", 0)
-                item_filter = Filter(e.get("FilterObject", 0), e.get("FilterVariation", 0), found) if found else None
-                piece = Piece(e["ObjectID"], (e["X"], e["Y"]), e["Variation"], direction, e["Color"], item_filter)
-                layout.put((x, y), piece)
-        for tile_info in data["TileInfos"]:
+                layout.put((x, y), Piece.from_json(e))
+        for tile_info in legacy["TileInfos"]:
             x, y = tile_info["Position"]
             layout.tiles[(x, y)] = list(tile_info["Tiles"])
         return layout
 
     def to_json(self, name: str, description: str) -> BlueprintJson:
-        """Shift everything so the lowest x and y are 0, as the mod's own Save() does."""
+        """Shift everything so the lowest x and y are 0, as the mod's own save does.
+
+        Tiles come first, sorted by place order, then each object with its own commands.
+        """
         used = self.solid | self.floor | self.under | {p for p, ts in self.tiles.items() if ts}
         mx, my = min(p[0] for p in used), min(p[1] for p in used)
 
         def order(p: Pos) -> Pos:
             return (p[1], p[0])
 
+        tiles: list[Command] = [
+            {"op": "Tile", "tileset": t["tileset"], "tileType": t["tileType"], "x": p[0] - mx, "y": p[1] - my}
+            for p in sorted(self.tiles, key=order)
+            for t in self.tiles[p]
+        ]
+        tiles.sort(key=lambda c: PLACE_ORDER.get(c["tileType"], DEFAULT_PLACE_ORDER))  # stable
+        objects = [
+            c
+            for p in sorted(self.cells, key=order)
+            for e in self.cells[p]
+            for c in entity_commands(e, (p[0] - mx, p[1] - my))
+        ]
         return {
+            "Version": FORMAT_VERSION,
             "Name": name,
             "Description": description,
-            "EntityInfos": [
-                {"Entities": self.cells[p], "Position": [p[0] - mx, p[1] - my]} for p in sorted(self.cells, key=order)
-            ],
-            "TileInfos": [
-                {"Position": [p[0] - mx, p[1] - my], "Tiles": self.tiles[p]}
-                for p in sorted(self.tiles, key=order)
-                if self.tiles[p]
-            ],
+            "Date": SAVE_DATE,
+            "Favorite": False,
+            "Commands": tiles + objects,
             "Size": [max(p[0] for p in used) - mx, max(p[1] for p in used) - my],
         }
 

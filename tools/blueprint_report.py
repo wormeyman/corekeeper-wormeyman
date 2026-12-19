@@ -6,7 +6,8 @@
 """Show what a BuildingBlueprint mod blueprint holds: a map and the items one paste needs.
 
 Blueprints store objects and tiles as numbers. This script reads the names from the
-game's own Pug.Base.dll (read only; no game code runs). Multi-tile objects are drawn from
+game's own Pug.Base.dll (read only; no game code runs). It reads both the BuildingBlueprint
+2.0 format (`Commands`) and the older one (`EntityInfos`, `TileInfos`). Multi-tile objects are drawn from
 their stored position up and to the right.
 
 Usage:
@@ -72,33 +73,68 @@ class Report:
             self.cells[pos] = self.cells.get(pos, "") + symbol
 
 
+@dataclass
+class Placed:
+    """An object (`size` set) or a tile (`tileset` set) at a position."""
+
+    pos: Pos
+    id: int
+    size: Pos = (1, 1)
+    tileset: int | None = None
+
+
+def read_placed(blueprint: dict[str, Any]) -> list[Placed]:
+    """Objects and tiles from either file format.
+
+    BuildingBlueprint 2.0 saves a `Version` and a `Commands` list, where a Size command belongs
+    to the Entity before it. Older files have `EntityInfos` and `TileInfos`.
+    """
+    placed: list[Placed] = []
+    if "Version" not in blueprint:
+        for info in blueprint.get("EntityInfos", []):
+            x, y = info["Position"]
+            placed += [Placed((x, y), e["ObjectID"], (e.get("X", 1), e.get("Y", 1))) for e in info["Entities"]]
+        for info in blueprint.get("TileInfos", []):
+            x, y = info["Position"]
+            placed += [Placed((x, y), t["tileType"], tileset=t.get("tileset", 0)) for t in info["Tiles"]]
+        return placed
+    last: Placed | None = None
+    for c in blueprint.get("Commands") or []:
+        op = str(c.get("op", "")).lower()  # the mod reads it ignoring case; missing numbers are 0
+        pos = (int(c.get("x", 0)), int(c.get("y", 0)))
+        if op == "tile":
+            placed.append(Placed(pos, int(c.get("tileType", 0)), tileset=int(c.get("tileset", 0))))
+        elif op == "entity":
+            last = Placed(pos, int(c.get("objectID", 0)))
+            placed.append(last)
+        elif op == "size" and last:
+            last.size = (max(1, int(c.get("X", 1))), max(1, int(c.get("Y", 1))))
+    return placed
+
+
 def collect(blueprint: dict[str, Any], object_names: dict[int, str], tile_names: dict[int, str]) -> Report:
     report = Report()
     object_symbols, tile_symbols = iter(OBJECT_SYMBOLS), iter(TILE_SYMBOLS)
     symbol_for: dict[str, str] = {}
-    for info in blueprint.get("EntityInfos", []):
-        x, y = info["Position"]
-        for e in info["Entities"]:
-            oid: int = e["ObjectID"]
-            name = object_names.get(oid, f"unknown object {oid}")
+    for item in read_placed(blueprint):
+        (x, y) = item.pos
+        if item.tileset is None:
+            name = object_names.get(item.id, f"unknown object {item.id}")
             if name not in symbol_for:
                 symbol_for[name] = next(object_symbols, "?")
                 report.legend[symbol_for[name]] = name
-            for dx in range(e.get("X", 1)):
-                for dy in range(e.get("Y", 1)):
+            for dx in range(item.size[0]):
+                for dy in range(item.size[1]):
                     report.mark((x + dx, y + dy), symbol_for[name])
             report.objects[name] += 1  # variations (often which way it faces) share one item
-    for info in blueprint.get("TileInfos", []):
-        x, y = info["Position"]
-        for t in info["Tiles"]:
-            tile_id: int = t["tileType"]
-            name = tile_names.get(tile_id, f"unknown tile {tile_id}")
+        else:
+            name = tile_names.get(item.id, f"unknown tile {item.id}")
             key = f"tile:{name}"
             if key not in symbol_for:
                 symbol_for[key] = next(tile_symbols, "?")
                 report.legend[symbol_for[key]] = f"{name} (tile)"
             report.mark((x, y), symbol_for[key])
-            report.tiles[(name, t.get("tileset", 0))] += 1
+            report.tiles[(name, item.tileset)] += 1
     return report
 
 
@@ -113,7 +149,8 @@ def print_map(report: Report) -> None:
         print(f"{y:>3} {row}")
     print("    " + " ".join(str(x).ljust(width) for x in columns))
     print("\nLegend:")
-    for symbol, name in report.legend.items():
+    # objects first, then tiles (sorted() keeps the order within each)
+    for symbol, name in sorted(report.legend.items(), key=lambda kv: kv[1].endswith(" (tile)")):
         print(f"  {symbol}  {name}")
 
 

@@ -1,1915 +1,1866 @@
 {
+  "Version": {
+    "Major": 2,
+    "Minor": 0,
+    "Build": -1,
+    "Revision": -1,
+    "MajorRevision": -1,
+    "MinorRevision": -1
+  },
   "Name": "Smelting loop - 10 ores",
   "Description": "Ores into the bottom-left chest, bars out of the top-left chest. Lamps carry the power and light. The loading-arm filters are in this file, but the published mod skips them; if they come out unset, set the loading arms (the row between the belt and the smelters), left to right: copper, tin, iron, gold, scarlet, octarine, galaxite, solarite, pandorium, relucite ore. Leave the other arms unfiltered.",
-  "EntityInfos": [
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        },
-        {
-          "ObjectID": 6501,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        2,
-        0
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        3,
-        0
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        4,
-        0
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        5,
-        0
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        6,
-        0
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        7,
-        0
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        8,
-        0
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        9,
-        0
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        10,
-        0
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        11,
-        0
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        12,
-        0
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        13,
-        0
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        14,
-        0
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        15,
-        0
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        16,
-        0
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 100,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            -1
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        0,
-        1
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6652,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 3
-        }
-      ],
-      "Position": [
-        1,
-        1
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 1,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        },
-        {
-          "ObjectID": 6501,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        2,
-        1
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 1,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        3,
-        1
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 1,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        4,
-        1
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 1,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        5,
-        1
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 1,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        6,
-        1
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 1,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        7,
-        1
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 1,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        8,
-        1
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 1,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        9,
-        1
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 1,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        10,
-        1
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 1,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        11,
-        1
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 1,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        12,
-        1
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 1,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        13,
-        1
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 1,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        14,
-        1
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 1,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        15,
-        1
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 2,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        16,
-        1
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 140,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        2,
-        2
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6652,
-          "X": 1,
-          "Y": 1,
-          "Variation": 2,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 3,
-          "FilterType": 1,
-          "FilterObject": 1500,
-          "FilterVariation": 0
-        }
-      ],
-      "Position": [
-        3,
-        2
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6652,
-          "X": 1,
-          "Y": 1,
-          "Variation": 2,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 3,
-          "FilterType": 1,
-          "FilterObject": 1505,
-          "FilterVariation": 0
-        }
-      ],
-      "Position": [
-        4,
-        2
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6652,
-          "X": 1,
-          "Y": 1,
-          "Variation": 2,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 3,
-          "FilterType": 1,
-          "FilterObject": 1510,
-          "FilterVariation": 0
-        }
-      ],
-      "Position": [
-        5,
-        2
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6652,
-          "X": 1,
-          "Y": 1,
-          "Variation": 2,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 3,
-          "FilterType": 1,
-          "FilterObject": 1520,
-          "FilterVariation": 0
-        }
-      ],
-      "Position": [
-        6,
-        2
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6652,
-          "X": 1,
-          "Y": 1,
-          "Variation": 2,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 3,
-          "FilterType": 1,
-          "FilterObject": 1521,
-          "FilterVariation": 0
-        }
-      ],
-      "Position": [
-        7,
-        2
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6652,
-          "X": 1,
-          "Y": 1,
-          "Variation": 2,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 3,
-          "FilterType": 1,
-          "FilterObject": 1522,
-          "FilterVariation": 0
-        }
-      ],
-      "Position": [
-        8,
-        2
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6652,
-          "X": 1,
-          "Y": 1,
-          "Variation": 2,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 3,
-          "FilterType": 1,
-          "FilterObject": 1523,
-          "FilterVariation": 0
-        }
-      ],
-      "Position": [
-        9,
-        2
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 140,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        10,
-        2
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6652,
-          "X": 1,
-          "Y": 1,
-          "Variation": 2,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 3,
-          "FilterType": 1,
-          "FilterObject": 1524,
-          "FilterVariation": 0
-        }
-      ],
-      "Position": [
-        11,
-        2
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 140,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        12,
-        2
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6652,
-          "X": 1,
-          "Y": 1,
-          "Variation": 2,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 3,
-          "FilterType": 1,
-          "FilterObject": 1525,
-          "FilterVariation": 0
-        }
-      ],
-      "Position": [
-        13,
-        2
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 140,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        14,
-        2
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6652,
-          "X": 1,
-          "Y": 1,
-          "Variation": 2,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 3,
-          "FilterType": 1,
-          "FilterObject": 1526,
-          "FilterVariation": 0
-        }
-      ],
-      "Position": [
-        15,
-        2
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 140,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        16,
-        2
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 140,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        2,
-        3
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 4004,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            -1
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        3,
-        3
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 4004,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            -1
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        4,
-        3
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 4004,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            -1
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        5,
-        3
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 4015,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        6,
-        3
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 4015,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        7,
-        3
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 4015,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        8,
-        3
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 4032,
-          "X": 2,
-          "Y": 2,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        9,
-        3
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 4032,
-          "X": 2,
-          "Y": 2,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        11,
-        3
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 4032,
-          "X": 2,
-          "Y": 2,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        13,
-        3
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 4032,
-          "X": 2,
-          "Y": 2,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        15,
-        3
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 4100,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        2,
-        4
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6652,
-          "X": 1,
-          "Y": 1,
-          "Variation": 2,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 3
-        }
-      ],
-      "Position": [
-        3,
-        4
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6652,
-          "X": 1,
-          "Y": 1,
-          "Variation": 2,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 3
-        }
-      ],
-      "Position": [
-        4,
-        4
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6652,
-          "X": 1,
-          "Y": 1,
-          "Variation": 2,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 3
-        }
-      ],
-      "Position": [
-        5,
-        4
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6652,
-          "X": 1,
-          "Y": 1,
-          "Variation": 2,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 3
-        }
-      ],
-      "Position": [
-        6,
-        4
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6652,
-          "X": 1,
-          "Y": 1,
-          "Variation": 2,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 3
-        }
-      ],
-      "Position": [
-        7,
-        4
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6652,
-          "X": 1,
-          "Y": 1,
-          "Variation": 2,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 3
-        }
-      ],
-      "Position": [
-        8,
-        4
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 140,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        2,
-        5
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        3,
-        5
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        4,
-        5
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        5,
-        5
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        6,
-        5
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        7,
-        5
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        },
-        {
-          "ObjectID": 6501,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        8,
-        5
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6652,
-          "X": 1,
-          "Y": 1,
-          "Variation": 2,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 3
-        }
-      ],
-      "Position": [
-        9,
-        5
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 140,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        10,
-        5
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6652,
-          "X": 1,
-          "Y": 1,
-          "Variation": 2,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 3
-        }
-      ],
-      "Position": [
-        11,
-        5
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 140,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        12,
-        5
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6652,
-          "X": 1,
-          "Y": 1,
-          "Variation": 2,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 3
-        }
-      ],
-      "Position": [
-        13,
-        5
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 140,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        14,
-        5
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6652,
-          "X": 1,
-          "Y": 1,
-          "Variation": 2,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 3
-        }
-      ],
-      "Position": [
-        15,
-        5
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 140,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        16,
-        5
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 100,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            -1
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        0,
-        6
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6652,
-          "X": 1,
-          "Y": 1,
-          "Variation": 1,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 3
-        }
-      ],
-      "Position": [
-        1,
-        6
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 140,
-          "X": 1,
-          "Y": 1,
-          "Variation": 0,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        2,
-        6
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        3,
-        6
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        4,
-        6
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        5,
-        6
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        6,
-        6
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        7,
-        6
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        8,
-        6
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        9,
-        6
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        10,
-        6
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        11,
-        6
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        12,
-        6
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        13,
-        6
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        14,
-        6
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        15,
-        6
-      ]
-    },
-    {
-      "Entities": [
-        {
-          "ObjectID": 6651,
-          "X": 1,
-          "Y": 1,
-          "Variation": 3,
-          "Direction": [
-            0,
-            0
-          ],
-          "Color": 0
-        }
-      ],
-      "Position": [
-        16,
-        6
-      ]
+  "Date": "2026-12-19T00:00:00",
+  "Favorite": false,
+  "Commands": [
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 0,
+      "x": 2,
+      "y": 0
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6501,
+      "variation": 0,
+      "x": 2,
+      "y": 0
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 3,
+      "y": 0
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 4,
+      "y": 0
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 5,
+      "y": 0
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 6,
+      "y": 0
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 7,
+      "y": 0
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 8,
+      "y": 0
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 9,
+      "y": 0
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 10,
+      "y": 0
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 11,
+      "y": 0
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 12,
+      "y": 0
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 13,
+      "y": 0
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 14,
+      "y": 0
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 15,
+      "y": 0
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 16,
+      "y": 0
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 100,
+      "variation": 0,
+      "x": 0,
+      "y": 1
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": -1
+    },
+    {
+      "op": "Entity",
+      "objectID": 6652,
+      "variation": 3,
+      "x": 1,
+      "y": 1
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Paint",
+      "color": 3
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 1,
+      "x": 2,
+      "y": 1
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6501,
+      "variation": 0,
+      "x": 2,
+      "y": 1
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 1,
+      "x": 3,
+      "y": 1
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 1,
+      "x": 4,
+      "y": 1
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 1,
+      "x": 5,
+      "y": 1
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 1,
+      "x": 6,
+      "y": 1
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 1,
+      "x": 7,
+      "y": 1
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 1,
+      "x": 8,
+      "y": 1
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 1,
+      "x": 9,
+      "y": 1
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 1,
+      "x": 10,
+      "y": 1
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 1,
+      "x": 11,
+      "y": 1
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 1,
+      "x": 12,
+      "y": 1
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 1,
+      "x": 13,
+      "y": 1
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 1,
+      "x": 14,
+      "y": 1
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 1,
+      "x": 15,
+      "y": 1
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 2,
+      "x": 16,
+      "y": 1
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 140,
+      "variation": 0,
+      "x": 2,
+      "y": 2
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6652,
+      "variation": 2,
+      "x": 3,
+      "y": 2
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Paint",
+      "color": 3
+    },
+    {
+      "op": "ObjFilter",
+      "filterType": 1,
+      "filterObject": 1500,
+      "filterVariation": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6652,
+      "variation": 2,
+      "x": 4,
+      "y": 2
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Paint",
+      "color": 3
+    },
+    {
+      "op": "ObjFilter",
+      "filterType": 1,
+      "filterObject": 1505,
+      "filterVariation": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6652,
+      "variation": 2,
+      "x": 5,
+      "y": 2
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Paint",
+      "color": 3
+    },
+    {
+      "op": "ObjFilter",
+      "filterType": 1,
+      "filterObject": 1510,
+      "filterVariation": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6652,
+      "variation": 2,
+      "x": 6,
+      "y": 2
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Paint",
+      "color": 3
+    },
+    {
+      "op": "ObjFilter",
+      "filterType": 1,
+      "filterObject": 1520,
+      "filterVariation": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6652,
+      "variation": 2,
+      "x": 7,
+      "y": 2
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Paint",
+      "color": 3
+    },
+    {
+      "op": "ObjFilter",
+      "filterType": 1,
+      "filterObject": 1521,
+      "filterVariation": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6652,
+      "variation": 2,
+      "x": 8,
+      "y": 2
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Paint",
+      "color": 3
+    },
+    {
+      "op": "ObjFilter",
+      "filterType": 1,
+      "filterObject": 1522,
+      "filterVariation": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6652,
+      "variation": 2,
+      "x": 9,
+      "y": 2
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Paint",
+      "color": 3
+    },
+    {
+      "op": "ObjFilter",
+      "filterType": 1,
+      "filterObject": 1523,
+      "filterVariation": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 140,
+      "variation": 0,
+      "x": 10,
+      "y": 2
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6652,
+      "variation": 2,
+      "x": 11,
+      "y": 2
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Paint",
+      "color": 3
+    },
+    {
+      "op": "ObjFilter",
+      "filterType": 1,
+      "filterObject": 1524,
+      "filterVariation": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 140,
+      "variation": 0,
+      "x": 12,
+      "y": 2
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6652,
+      "variation": 2,
+      "x": 13,
+      "y": 2
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Paint",
+      "color": 3
+    },
+    {
+      "op": "ObjFilter",
+      "filterType": 1,
+      "filterObject": 1525,
+      "filterVariation": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 140,
+      "variation": 0,
+      "x": 14,
+      "y": 2
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6652,
+      "variation": 2,
+      "x": 15,
+      "y": 2
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Paint",
+      "color": 3
+    },
+    {
+      "op": "ObjFilter",
+      "filterType": 1,
+      "filterObject": 1526,
+      "filterVariation": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 140,
+      "variation": 0,
+      "x": 16,
+      "y": 2
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 140,
+      "variation": 0,
+      "x": 2,
+      "y": 3
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 4004,
+      "variation": 0,
+      "x": 3,
+      "y": 3
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": -1
+    },
+    {
+      "op": "Entity",
+      "objectID": 4004,
+      "variation": 0,
+      "x": 4,
+      "y": 3
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": -1
+    },
+    {
+      "op": "Entity",
+      "objectID": 4004,
+      "variation": 0,
+      "x": 5,
+      "y": 3
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": -1
+    },
+    {
+      "op": "Entity",
+      "objectID": 4015,
+      "variation": 0,
+      "x": 6,
+      "y": 3
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 4015,
+      "variation": 0,
+      "x": 7,
+      "y": 3
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 4015,
+      "variation": 0,
+      "x": 8,
+      "y": 3
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 4032,
+      "variation": 0,
+      "x": 9,
+      "y": 3
+    },
+    {
+      "op": "Size",
+      "X": 2,
+      "Y": 2
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 4032,
+      "variation": 0,
+      "x": 11,
+      "y": 3
+    },
+    {
+      "op": "Size",
+      "X": 2,
+      "Y": 2
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 4032,
+      "variation": 0,
+      "x": 13,
+      "y": 3
+    },
+    {
+      "op": "Size",
+      "X": 2,
+      "Y": 2
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 4032,
+      "variation": 0,
+      "x": 15,
+      "y": 3
+    },
+    {
+      "op": "Size",
+      "X": 2,
+      "Y": 2
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 4100,
+      "variation": 0,
+      "x": 2,
+      "y": 4
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6652,
+      "variation": 2,
+      "x": 3,
+      "y": 4
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Paint",
+      "color": 3
+    },
+    {
+      "op": "Entity",
+      "objectID": 6652,
+      "variation": 2,
+      "x": 4,
+      "y": 4
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Paint",
+      "color": 3
+    },
+    {
+      "op": "Entity",
+      "objectID": 6652,
+      "variation": 2,
+      "x": 5,
+      "y": 4
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Paint",
+      "color": 3
+    },
+    {
+      "op": "Entity",
+      "objectID": 6652,
+      "variation": 2,
+      "x": 6,
+      "y": 4
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Paint",
+      "color": 3
+    },
+    {
+      "op": "Entity",
+      "objectID": 6652,
+      "variation": 2,
+      "x": 7,
+      "y": 4
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Paint",
+      "color": 3
+    },
+    {
+      "op": "Entity",
+      "objectID": 6652,
+      "variation": 2,
+      "x": 8,
+      "y": 4
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Paint",
+      "color": 3
+    },
+    {
+      "op": "Entity",
+      "objectID": 140,
+      "variation": 0,
+      "x": 2,
+      "y": 5
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 0,
+      "x": 3,
+      "y": 5
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 0,
+      "x": 4,
+      "y": 5
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 0,
+      "x": 5,
+      "y": 5
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 0,
+      "x": 6,
+      "y": 5
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 0,
+      "x": 7,
+      "y": 5
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 0,
+      "x": 8,
+      "y": 5
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6501,
+      "variation": 0,
+      "x": 8,
+      "y": 5
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6652,
+      "variation": 2,
+      "x": 9,
+      "y": 5
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Paint",
+      "color": 3
+    },
+    {
+      "op": "Entity",
+      "objectID": 140,
+      "variation": 0,
+      "x": 10,
+      "y": 5
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6652,
+      "variation": 2,
+      "x": 11,
+      "y": 5
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Paint",
+      "color": 3
+    },
+    {
+      "op": "Entity",
+      "objectID": 140,
+      "variation": 0,
+      "x": 12,
+      "y": 5
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6652,
+      "variation": 2,
+      "x": 13,
+      "y": 5
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Paint",
+      "color": 3
+    },
+    {
+      "op": "Entity",
+      "objectID": 140,
+      "variation": 0,
+      "x": 14,
+      "y": 5
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6652,
+      "variation": 2,
+      "x": 15,
+      "y": 5
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Paint",
+      "color": 3
+    },
+    {
+      "op": "Entity",
+      "objectID": 140,
+      "variation": 0,
+      "x": 16,
+      "y": 5
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 100,
+      "variation": 0,
+      "x": 0,
+      "y": 6
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": -1
+    },
+    {
+      "op": "Entity",
+      "objectID": 6652,
+      "variation": 1,
+      "x": 1,
+      "y": 6
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Paint",
+      "color": 3
+    },
+    {
+      "op": "Entity",
+      "objectID": 140,
+      "variation": 0,
+      "x": 2,
+      "y": 6
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 3,
+      "y": 6
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 4,
+      "y": 6
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 5,
+      "y": 6
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 6,
+      "y": 6
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 7,
+      "y": 6
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 8,
+      "y": 6
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 9,
+      "y": 6
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 10,
+      "y": 6
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 11,
+      "y": 6
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 12,
+      "y": 6
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 13,
+      "y": 6
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 14,
+      "y": 6
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 15,
+      "y": 6
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
+    },
+    {
+      "op": "Entity",
+      "objectID": 6651,
+      "variation": 3,
+      "x": 16,
+      "y": 6
+    },
+    {
+      "op": "Size",
+      "X": 1,
+      "Y": 1
+    },
+    {
+      "op": "Direction",
+      "dirX": 0,
+      "dirY": 0
     }
   ],
-  "TileInfos": [],
   "Size": [
     16,
     6
